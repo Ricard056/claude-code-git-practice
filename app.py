@@ -17,8 +17,9 @@ def show_summary():
     for e in expenses:
         print(f"  {e['description']:<20} ${e['amount']:.2f}")
     total = sum(e["amount"] for e in expenses)
+    print("-" * 31)
     print(f"  {'TOTAL':<20} ${total:.2f}")
-    print("=============================\n")
+    print("=" * 31 + "\n")
 
 if __name__ == "__main__":
     print("Iniciando Expense Tracker v1.0\n")
